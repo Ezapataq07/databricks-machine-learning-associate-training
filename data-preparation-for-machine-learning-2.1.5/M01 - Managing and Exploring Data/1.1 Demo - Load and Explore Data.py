@@ -205,54 +205,37 @@ display(telco_df)
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC #### Step-by-Step Instructions for Creating a Bar Chart Using the Visualization Editor
+# MAGIC #### Step-by-Step instructions for creating visualizations using a visualization editor:
 # MAGIC
-# MAGIC **Step 1: Open the Visualization Editor**  
-# MAGIC   + Click the **"+"** button above your output cell and select **Visualization** from the menu to launch the visualization editor.
+# MAGIC **Step 1: Open Visualization Editor:**
+# MAGIC   +  Click on the '+' button above the output and choose the 'Visualization' option to open the visualization editor.
 # MAGIC
-# MAGIC **Step 2: Select Visualization Type**  
-# MAGIC   + At the top of the editor, locate the **Visualization type** dropdown.<br>
-# MAGIC   + Click the dropdown and select **Bar** to create a bar chart.
+# MAGIC **Step 2: Select Visualization Type:**
+# MAGIC   +  In the visualization editor, find the dropdown menu or toolbar that allows you to choose the type of graph or plot you want (e.g., bar chart, scatter plot, line chart).
 # MAGIC
-# MAGIC **Step 3: Set X and Y Columns**  
-# MAGIC   + In the **General** tab:
-# MAGIC     - Find the **X column** box and select the column for your horizontal axis.
-# MAGIC       - *Example*: `tenure` (to show tenure buckets).
-# MAGIC     - Under **Y columns**, click to select the column for your vertical axis.
-# MAGIC       - *Example*: `MonthlyCharges` (to show monthly charges).
+# MAGIC **Step 3: Choose X and Y Columns:**  
+# MAGIC   +  Once you've selected the type of visualization, look for options to choose the 'X' and 'Y' columns.
+# MAGIC   +  Select the column you want to represent on the horizontal axis ('X') and the column for the vertical axis ('Y').
 # MAGIC
-# MAGIC **Step 4: Choose Aggregation for Y Column**  
-# MAGIC   + Next to your chosen Y column, use the dropdown to select an aggregation method:
-# MAGIC     - **Sum**: Totals values (e.g., total monthly charges per tenure group).
-# MAGIC     - **Count**: Number of records per X value.
-# MAGIC     - **Average**, **Median**, **Min**, **Max**, **Standard deviation**: Other statistical summaries as required.
-# MAGIC     - *Example*: Choose **Sum** to display the total monthly charges for each tenure.
+# MAGIC **Step 4: Group By (Optional):**  
+# MAGIC   +  If you want to group the data by a specific column, look for the 'Group By' option.
+# MAGIC   + Choose a column that will define the groups in your visualization.
 # MAGIC
-# MAGIC **Step 5: (Optional) Group By Column**  
-# MAGIC   + In the **General** tab, use the **Group by** option to break down the bars by another column.
-# MAGIC     - Choose a categorical column, such as `Contract`, `PaymentMethod`, or `gender`.
-# MAGIC     - *Example*: Group by `Contract` to display side-by-side bars for each contract type within each tenure bucket.
+# MAGIC **Step 5: Customize Axis and Color:**  
+# MAGIC   + Depending on the tool, you may have additional customization options.
+# MAGIC   + Explore settings for customizing the X-axis and Y-axis labels, color schemes, and other visual attributes.
 # MAGIC
-# MAGIC **Step 6: Customize Chart Settings**  
-# MAGIC   + Explore the tabs at the top of the editor for further customization:
-# MAGIC     - **X axis**: Change scale (linear, category), edit labels, show/hide axis.
-# MAGIC     - **Y axis**: Set axis range, change scaling, edit name, show/hide axis, set start or end values.
-# MAGIC     - **Series**: Customize the order, rename groups/series, choose the axis (left/right) for each series.
-# MAGIC     - **Colors**: Assign colors to each group or category.
-# MAGIC     - **Data labels**: Enable/disable labels, select number, percent, or datetime formatting, customize display for more clarity.
-# MAGIC     - **General**: Normalize values to percentage, set handling for missing/NULL values, add error columns if needed.
+# MAGIC **Step 6: Add Additional Parameters (Optional):**
+# MAGIC   + Depending on the complexity of your data and the visualization tool, you might have additional options like selecting columns for the color, series, or data labels.
+# MAGIC   + Customize these parameters based on your visualization requirements.
 # MAGIC
-# MAGIC **Step 7: Preview and Adjust**  
-# MAGIC   + The chart will preview automatically on the right pane.
-# MAGIC   + Refine your visualization by:
-# MAGIC     - Changing X/Y selections, aggregation, or grouping.
-# MAGIC     - Tweaking axis range, or labels.
-# MAGIC     - Reordering or recoloring series for clarity.
-# MAGIC     - Turning on data labels or changing formatting for precise value display.
+# MAGIC **Step 7: Preview and Adjust:**
+# MAGIC   + Preview the visualization to see how it looks.
+# MAGIC   + If necessary, make adjustments to the settings until you achieve the desired visual representation.
 # MAGIC
-# MAGIC **Step 8: Save or Download**  
-# MAGIC   + When satisfied, click **Save** in the bottom-right corner to store the chart in your Notebook.
-# MAGIC   + Download ⤓ options are provided if you want to use the chart in presentations or share it in reports.
+# MAGIC **Step 8: Save or Export:**
+# MAGIC   + Once satisfied with the visualization, look for options to save or export the visualization.
+# MAGIC   + Save it for future reference or export it in a format suitable for presentations or reports.
 
 # COMMAND ----------
 

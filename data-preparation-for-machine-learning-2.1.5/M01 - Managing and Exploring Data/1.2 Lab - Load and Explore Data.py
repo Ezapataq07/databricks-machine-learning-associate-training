@@ -112,13 +112,13 @@ csv_name = 'telco-customer-churn-missing' ## CSV file name
 dataset_path = f"{DA.paths.datasets.telco}/{shared_volume_name}/{csv_name}.csv" ## Full path
 
 ## Read dataset with spark
-telco_df = spark.read.csv(dataset_path, header=True, inferSchema=True)
+telco_df = <FILL_IN>
 
 table_name = "telco_missing"
 table_name_bronze = f"{table_name}_bronze"
 
 ## Write it as delta table
-telco_df.write.saveAsTable(table_name_bronze)
+telco_df.write.<FILL_IN>
 telco_df.show()
 
 # COMMAND ----------
